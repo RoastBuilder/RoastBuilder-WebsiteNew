@@ -7,4 +7,4 @@ Create extensions for RoastMod using block-based coding.
 ## In development
 There are more updates to come.
 
-Thanks for shifting to [the new website](https://stayhealthywithpurtier-cmyk.github.io/RoastBuilder)
+Thanks for shifting to [the new website](https://stayhealthywithpurtier-cmyk.github.io/RoastBuilder)!
